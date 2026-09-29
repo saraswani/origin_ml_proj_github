@@ -44,13 +44,16 @@ export async function analyzeGitHubProfile(
       onProgress?.('Generating score...');
     }, 1300);
 
-    const response = await fetch('/api/analyze', {
+    const API_BASE = (import.meta.env.VITE_API_BASE_URL || '').replace(/\/$/, '') + '/api';
+
+    const response = await fetch(`${API_BASE}/analyze`, {
       method: 'POST',
       headers: {
         'Content-Type': 'application/json',
       },
       body: JSON.stringify({ username: clean }),
     });
+
 
     clearTimeout(progressTimer);
     clearTimeout(progressTimer2);
