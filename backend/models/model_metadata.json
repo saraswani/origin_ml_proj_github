@@ -1,0 +1,53 @@
+{
+  "model_type": "RandomForestRegressor",
+  "n_estimators": 100,
+  "max_depth": 12,
+  "features": [
+    "followers",
+    "following",
+    "public_repos",
+    "account_age_days",
+    "total_stars",
+    "total_forks",
+    "avg_stars_per_repo",
+    "avg_forks_per_repo",
+    "recent_updated_repos",
+    "pct_recent_updated",
+    "active_repos",
+    "num_languages",
+    "has_profile_readme",
+    "has_bio",
+    "profile_completeness",
+    "repo_description_completeness",
+    "repo_license_presence",
+    "pct_repos_with_readme",
+    "activity_proxy_score"
+  ],
+  "metrics": {
+    "test_mae": 2.014,
+    "test_rmse": 2.507,
+    "test_r2": 0.9893
+  },
+  "feature_importances": {
+    "repo_license_presence": 0.1329,
+    "activity_proxy_score": 0.1319,
+    "repo_description_completeness": 0.111,
+    "total_stars": 0.1058,
+    "profile_completeness": 0.1023,
+    "pct_repos_with_readme": 0.089,
+    "account_age_days": 0.0857,
+    "public_repos": 0.0607,
+    "num_languages": 0.0368,
+    "followers": 0.0328,
+    "total_forks": 0.0305,
+    "recent_updated_repos": 0.0286,
+    "active_repos": 0.0241,
+    "avg_stars_per_repo": 0.0134,
+    "avg_forks_per_repo": 0.0051,
+    "following": 0.0038,
+    "pct_recent_updated": 0.0032,
+    "has_profile_readme": 0.0021,
+    "has_bio": 0.0004
+  },
+  "note": "Score is an experimental benchmark based on public GitHub activity and profile signals. It is not a measure of programming ability."
+}
