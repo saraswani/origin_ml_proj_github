@@ -1,5 +1,4 @@
-import React from 'react';
-import { GitBranch, Activity } from 'lucide-react';
+import { GitBranch } from 'lucide-react';
 
 interface NavbarProps {
   onReset: () => void;
@@ -35,13 +34,8 @@ export const Navbar: React.FC<NavbarProps> = ({ onReset, isAnalyzed }) => {
             </button>
           )}
 
-          <div className="flex items-center gap-1.5 text-xs text-emerald-400 font-mono bg-emerald-950/40 border border-emerald-800/40 px-2.5 py-1 rounded-full">
-            <Activity className="w-3.5 h-3.5 animate-pulse" />
-            <span>Random Forest Active</span>
-          </div>
-
           <a
-            href="https://github.com"
+            href="https://github.com/saraswani"
             target="_blank"
             rel="noopener noreferrer"
             className="text-neutral-400 hover:text-white transition-colors"

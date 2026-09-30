@@ -164,9 +164,17 @@ export function App() {
           </div>
 
           <div className="flex items-center gap-4 text-neutral-400 font-mono">
-            <span>Model: RandomForestRegressor (100 Trees)</span>
-            <span>•</span>
-            <span>Zero OAuth Required</span>
+            <span>
+              powered by origin{' '}
+              <a
+                href="https://github.com/saraswani"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-emerald-400 hover:underline"
+              >
+                @saraswani
+              </a>
+            </span>
           </div>
         </div>
       </footer>
