@@ -96,8 +96,8 @@ export function App() {
         {!isLoading && result && (
           <div className="w-full animate-in fade-in duration-500">
             {/* Quick Re-Analyze Search Bar */}
-            <div className="mb-6 flex flex-col sm:flex-row items-center justify-between gap-4 p-3 bg-neutral-900/40 border border-neutral-800 rounded-xl">
-              <form onSubmit={handleInlineSearch} className="flex items-center gap-2 w-full sm:w-auto flex-1 max-w-md">
+            <div className="mb-6 flex flex-col md:flex-row items-stretch md:items-center justify-between gap-3 p-3 bg-neutral-900/50 border border-neutral-800/80 rounded-2xl backdrop-blur-md shadow-sm">
+              <form onSubmit={handleInlineSearch} className="flex items-center gap-2 w-full md:w-auto flex-1 max-w-md">
                 <div className="relative w-full">
                   <span className="absolute inset-y-0 left-0 pl-3 flex items-center pointer-events-none text-neutral-500 font-mono text-xs">
                     github.com/
@@ -107,25 +107,25 @@ export function App() {
                     value={searchInput}
                     onChange={(e) => setSearchInput(e.target.value)}
                     placeholder="username"
-                    className="w-full pl-24 pr-3 py-1.5 bg-neutral-950/80 border border-neutral-700 rounded-lg text-xs font-mono text-white focus:outline-none focus:border-emerald-500"
+                    className="w-full pl-24 pr-3 py-2 bg-neutral-950/80 border border-neutral-700/80 rounded-xl text-xs font-mono text-white focus:outline-none focus:border-emerald-500 focus:ring-1 focus:ring-emerald-500/30 transition-all"
                   />
                 </div>
                 <button
                   type="submit"
-                  className="px-3 py-1.5 bg-neutral-800 hover:bg-neutral-700 text-white rounded-lg text-xs font-mono flex items-center gap-1 transition-colors shrink-0 cursor-pointer"
+                  className="px-3.5 py-2 bg-neutral-800 hover:bg-neutral-700 active:scale-95 text-white rounded-xl text-xs font-mono flex items-center gap-1.5 transition-all shrink-0 cursor-pointer font-medium"
                 >
-                  <Search className="w-3 h-3" />
+                  <Search className="w-3.5 h-3.5" />
                   <span>Analyze</span>
                 </button>
               </form>
 
-              <div className="flex items-center gap-1.5 text-xs text-neutral-400 font-mono">
-                <span className="text-neutral-500">Quick view:</span>
+              <div className="flex items-center gap-1.5 text-xs text-neutral-400 font-mono flex-wrap">
+                <span className="text-neutral-500 text-[11px]">Quick view:</span>
                 {['torvalds', 'shadcn', 'antirez', 'octocat'].filter(u => u !== result.username).slice(0, 3).map((user) => (
                   <button
                     key={user}
                     onClick={() => handleAnalyze(user)}
-                    className="px-2 py-0.5 rounded bg-neutral-900 hover:bg-neutral-800 text-neutral-400 hover:text-white border border-neutral-800 transition-colors cursor-pointer"
+                    className="px-2 py-1 rounded-lg bg-neutral-900 hover:bg-neutral-800 text-neutral-400 hover:text-white border border-neutral-800 text-[11px] transition-colors cursor-pointer active:scale-95"
                   >
                     @{user}
                   </button>

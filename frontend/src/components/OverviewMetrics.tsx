@@ -61,7 +61,7 @@ export const OverviewMetrics: React.FC<OverviewMetricsProps> = ({ overview }) =>
           return (
             <div
               key={m.label}
-              className="p-4 rounded-xl bg-neutral-900/40 border border-neutral-800 flex flex-col justify-between"
+              className="p-4 rounded-2xl bg-gradient-to-b from-neutral-900/60 to-neutral-900/30 border border-neutral-800/80 flex flex-col justify-between hover:border-neutral-700/80 transition-all shadow-sm"
             >
               <div className="flex items-center justify-between text-neutral-500 mb-2">
                 <span className="text-[11px] font-mono">{m.label}</span>

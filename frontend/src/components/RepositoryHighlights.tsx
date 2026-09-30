@@ -48,7 +48,7 @@ export const RepositoryHighlights: React.FC<RepositoryHighlightsProps> = ({ repo
             href={repo.html_url}
             target="_blank"
             rel="noopener noreferrer"
-            className="group p-5 rounded-xl bg-neutral-900/40 border border-neutral-800 hover:border-neutral-700 hover:bg-neutral-900/70 transition-all flex flex-col justify-between"
+            className="group p-5 rounded-2xl bg-gradient-to-b from-neutral-900/60 to-neutral-900/30 border border-neutral-800/80 hover:border-neutral-700 hover:bg-neutral-900/80 hover:shadow-lg transition-all flex flex-col justify-between"
           >
             <div>
               <div className="flex items-start justify-between gap-2 mb-2">

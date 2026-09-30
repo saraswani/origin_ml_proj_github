@@ -36,11 +36,14 @@ export const LandingHero: React.FC<LandingHeroProps> = ({ onAnalyze, isLoading }
 
 
   return (
-    <div className="w-full max-w-4xl mx-auto px-4 py-16 sm:py-24 text-center">
+    <div className="relative w-full max-w-4xl mx-auto px-4 py-12 sm:py-20 text-center">
+      {/* Ambient gradient glow in hero background */}
+      <div className="pointer-events-none absolute -top-24 left-1/2 -translate-x-1/2 w-72 sm:w-[500px] h-72 sm:h-[500px] bg-gradient-to-tr from-emerald-500/10 via-cyan-500/10 to-indigo-500/10 blur-3xl rounded-full -z-10" />
+
       {/* Badge */}
-      <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-neutral-900 border border-neutral-800 text-neutral-300 text-xs font-mono mb-8">
+      <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-neutral-900/90 border border-neutral-800 text-neutral-300 text-xs font-mono mb-6 sm:mb-8 backdrop-blur-md shadow-sm">
         <ShieldCheck className="w-3.5 h-3.5 text-emerald-400" />
-        <span>Scikit-Learn Random Forest Regression</span>
+        <span className="truncate">Scikit-Learn Random Forest Regression</span>
       </div>
 
       {/* Hero Title */}
@@ -57,10 +60,10 @@ export const LandingHero: React.FC<LandingHeroProps> = ({ onAnalyze, isLoading }
       </p>
 
       {/* Form Input */}
-      <div className="max-w-xl mx-auto mb-4">
-        <form onSubmit={handleSubmit} className="relative flex flex-col sm:flex-row gap-2">
+      <div className="max-w-xl mx-auto mb-5">
+        <form onSubmit={handleSubmit} className="relative flex flex-col sm:flex-row gap-2.5 sm:gap-2">
           <div className="relative flex-1">
-            <div className="absolute inset-y-0 left-0 pl-3.5 flex items-center pointer-events-none text-neutral-500 font-mono text-sm">
+            <div className="absolute inset-y-0 left-0 pl-3.5 flex items-center pointer-events-none text-neutral-500 font-mono text-xs sm:text-sm">
               github.com/
             </div>
             <input
@@ -69,15 +72,14 @@ export const LandingHero: React.FC<LandingHeroProps> = ({ onAnalyze, isLoading }
               onChange={handleInputChange}
               placeholder="username"
               disabled={isLoading}
-              className="w-full pl-28 pr-4 py-3.5 bg-neutral-900/90 border border-neutral-700 focus:border-emerald-500 rounded-xl text-white font-mono text-sm focus:outline-none focus:ring-1 focus:ring-emerald-500/50 transition-all placeholder:text-neutral-600 disabled:opacity-50"
+              className="w-full pl-24 sm:pl-28 pr-4 py-3.5 bg-neutral-900/90 border border-neutral-700/80 focus:border-emerald-500 rounded-xl text-white font-mono text-sm focus:outline-none focus:ring-2 focus:ring-emerald-500/20 transition-all placeholder:text-neutral-600 disabled:opacity-50 shadow-inner"
               autoFocus
             />
-
           </div>
           <button
             type="submit"
             disabled={isLoading || !username.trim()}
-            className="px-6 py-3.5 bg-white hover:bg-neutral-200 text-neutral-950 font-medium text-sm rounded-xl flex items-center justify-center gap-2 transition-all disabled:opacity-40 disabled:cursor-not-allowed shadow-sm font-sans shrink-0 cursor-pointer"
+            className="w-full sm:w-auto px-6 py-3.5 bg-white hover:bg-neutral-200 active:scale-[0.98] text-neutral-950 font-semibold text-sm rounded-xl flex items-center justify-center gap-2 transition-all disabled:opacity-40 disabled:cursor-not-allowed shadow-md font-sans shrink-0 cursor-pointer"
           >
             {isLoading ? (
               <span className="flex items-center gap-2">
@@ -95,7 +97,7 @@ export const LandingHero: React.FC<LandingHeroProps> = ({ onAnalyze, isLoading }
       </div>
 
       {/* Sample user suggestions & public notice */}
-      <div className="flex flex-col sm:flex-row items-center justify-center gap-3 text-xs text-neutral-500 mb-16 font-mono">
+      <div className="flex flex-col sm:flex-row items-center justify-center gap-2.5 sm:gap-3 text-xs text-neutral-500 mb-12 sm:mb-16 font-mono">
         <span className="text-neutral-500">Try popular profiles:</span>
         <div className="flex items-center gap-1.5 flex-wrap justify-center">
           {['octocat', 'torvalds', 'shadcn', 'antirez'].map((user) => (
@@ -104,7 +106,7 @@ export const LandingHero: React.FC<LandingHeroProps> = ({ onAnalyze, isLoading }
               onClick={() => handleSampleClick(user)}
               type="button"
               disabled={isLoading}
-              className="px-2 py-0.5 rounded bg-neutral-900 hover:bg-neutral-800 hover:text-neutral-300 border border-neutral-800 text-neutral-400 transition-colors cursor-pointer"
+              className="px-2.5 py-1 sm:py-0.5 rounded-lg sm:rounded bg-neutral-900/90 hover:bg-neutral-800 hover:text-neutral-200 border border-neutral-800 text-neutral-400 transition-colors cursor-pointer active:scale-95"
             >
               @{user}
             </button>

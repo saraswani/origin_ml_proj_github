@@ -2,12 +2,13 @@
 
 @layer base {
   :root {
-    --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
-    --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+    --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace;
   }
 
   body {
-    @apply bg-[#0b0f17] text-neutral-100 antialiased min-h-screen selection:bg-neutral-800 selection:text-white;
+    font-family: var(--font-sans);
+    @apply bg-[#0b0f17] text-neutral-100 antialiased min-h-screen selection:bg-emerald-500/20 selection:text-emerald-300;
     font-feature-settings: "cv02", "cv03", "cv04", "cv11";
   }
 }

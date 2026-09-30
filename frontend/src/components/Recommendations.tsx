@@ -52,7 +52,7 @@ export const Recommendations: React.FC<RecommendationsProps> = ({ recommendation
         {recommendations.map((rec, index) => (
           <div
             key={index}
-            className="p-4 rounded-xl bg-neutral-900/40 border border-neutral-800 hover:border-neutral-700 transition-colors flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4"
+            className="p-4 sm:p-5 rounded-2xl bg-gradient-to-b from-neutral-900/60 to-neutral-900/30 border border-neutral-800/80 hover:border-neutral-700 transition-all flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 shadow-sm"
           >
             <div className="flex items-start gap-3.5 flex-1">
               <div className="w-7 h-7 rounded-lg bg-neutral-800 border border-neutral-700 flex items-center justify-center text-emerald-400 shrink-0 mt-0.5">

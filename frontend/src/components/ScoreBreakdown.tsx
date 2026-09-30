@@ -57,7 +57,7 @@ export const ScoreBreakdown: React.FC<ScoreBreakdownProps> = ({ breakdown }) => 
           return (
             <div
               key={cat.id}
-              className="p-5 rounded-xl bg-neutral-900/40 border border-neutral-800 flex flex-col justify-between hover:border-neutral-700/80 transition-colors"
+              className="p-5 rounded-2xl bg-gradient-to-b from-neutral-900/60 to-neutral-900/30 border border-neutral-800/80 flex flex-col justify-between hover:border-neutral-700/80 hover:shadow-lg transition-all"
             >
               <div>
                 <div className="flex items-center justify-between mb-3">
