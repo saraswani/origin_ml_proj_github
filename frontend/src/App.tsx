@@ -163,18 +163,8 @@ export function App() {
             <span>Machine Learning GitHub Profile Strength Analyzer</span>
           </div>
 
-          <div className="flex items-center gap-4 text-neutral-400 font-mono">
-            <span>
-              powered by origin{' '}
-              <a
-                href="https://github.com/saraswani"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="text-emerald-400 hover:underline"
-              >
-                @saraswani
-              </a>
-            </span>
+          <div className="flex items-center gap-4 text-neutral-500 font-mono text-[11px]">
+            <span>Random Forest Model v1.0</span>
           </div>
         </div>
       </footer>
